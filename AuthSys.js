@@ -13,7 +13,7 @@ function createAuthSystem(maxAttempts){
         },
 
         login(login, password){
-            const users = users[login];
+            const user = users[login];
 
             if(!user) {
                 console.log("There is no such user")
